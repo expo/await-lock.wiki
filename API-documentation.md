@@ -6,17 +6,17 @@ A mutex lock for coordination across async functions
 
 ### Constructors
 
-- [constructor](AwaitLock.md#constructor)
+- [constructor](#constructor)
 
 ### Accessors
 
-- [acquired](AwaitLock.md#acquired)
+- [acquired](#acquired)
 
 ### Methods
 
-- [acquireAsync](AwaitLock.md#acquireasync)
-- [release](AwaitLock.md#release)
-- [tryAcquire](AwaitLock.md#tryacquire)
+- [acquireAsync](#acquireasync)
+- [release](#release)
+- [tryAcquire](#tryacquire)
 
 ## Constructors
 
